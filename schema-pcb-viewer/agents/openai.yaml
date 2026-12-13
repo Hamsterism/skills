@@ -1,0 +1,4 @@
+interface:
+  display_name: "Schema PCB Viewer"
+  short_description: "审阅原理图与 PCB，输出分级问题报告与固件 pinmap"
+  default_prompt: "Use $schema-pcb-viewer to review this schematic and PCB, then produce a graded review report and a pinmap for firmware development."
