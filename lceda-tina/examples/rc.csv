@@ -1,0 +1,5 @@
+ref,pin,net,value
+R1,1,IN,1k
+R1,2,OUT,1k
+C1,1,OUT,1uF
+C1,2,GND,1uF
